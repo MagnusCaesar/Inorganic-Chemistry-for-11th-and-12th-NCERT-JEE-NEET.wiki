@@ -24,3 +24,5 @@
 <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 3.1. Select a particular topic and do only that deck[something you know quite well but forget unless you review it OR if you&#39;re one of those exceptionally gifted kids that can remember anything, you will not need this OR if those chapters you thought won&#39;t be coming for JEE{Yes, they will absolutely come and spoil your life, so please do them}]</p>
 
 <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 3.2. use settings given in &quot;2.&quot;</p>
+
+<p>4. If you don&#39;t get any of this, please join the <a href="https://discord.com/invite/kbSXsRTUC2">discord </a>server and ask for help</p>
