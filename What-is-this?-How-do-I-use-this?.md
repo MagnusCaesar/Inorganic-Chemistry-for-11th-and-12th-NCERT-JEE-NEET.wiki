@@ -5,7 +5,7 @@ Watch <a href="https://www.youtube.com/watch?v=uLfczzq9z_8&amp;feature=youtu.be"
 
 <p>Recommended Settings :</p>
 
-<p>The options menu given below might look diffrerent depending on your anki version, fret not; just go through each tab to find the setting with the same title and change accordingly</p>
+<p>The options menu given below might look different depending on your Anki version(this is for 2.1.45+), fret not; just go through each tab to find the setting with the same title and change accordingly</p>
 
 <p><img src="https://ckeditor.com/apps/ckfinder/userfiles/files/image.png" style="height:899px; width:1561px" /></p>
 
