@@ -21,6 +21,6 @@
 
 <p>3. if you&#39;ve less than a month, I have no hopes of my deck helping you but....</p>
 
-<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 3.1. Select a particular topic and do only that deck[something you know quite well but forget unless you review it OR if you&#39;re one of those exceptionally gifted kids that can remember anything, you&nbsp;&nbsp;&nbsp;&nbsp; will not need this OR if those chapters you thought won&#39;t be coming for JEE{Yes, they will absolutely come and spoil your life, so please do them}]</p>
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 3.1. Select a particular topic and do only that deck[something you know quite well but forget unless you review it OR if you&#39;re one of those exceptionally gifted kids that can remember anything, you will not need this OR if those chapters you thought won&#39;t be coming for JEE{Yes, they will absolutely come and spoil your life, so please do them}]</p>
 
 <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 3.2. use settings given in &quot;2.&quot;</p>
