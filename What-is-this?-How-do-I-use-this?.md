@@ -6,9 +6,9 @@
 
 <p>Recommended Settings :</p>
 
-<p>The options menu given below might look diffrerent depending on your anki version, fret not; just go through each tab to find the setting with the same title and change accordingly</p>
+<p>The options menu given below might look different depending on your Anki version(<2.1.45), fret not; just go through each tab to find the setting with the same title and change accordingly</p>
 
-<p>1. If you&#39;re starting my deck in around 6 months before your target exam(feel free to increase the max interval up to 11 days[though I would recomend the range of 7-9])</p>
+<p>1. If you&#39;re starting my deck in around 6 months before your target exam(feel free to increase the max interval up to 14 days[though I would recommend the range of 7-9])</p>
 
 <p><img src="https://ckeditor.com/apps/ckfinder/userfiles/files/image.png" style="height:899px; width:1561px" /></p>
 
