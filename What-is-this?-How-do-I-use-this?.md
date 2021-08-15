@@ -15,7 +15,7 @@
 <p><br />
 2. To start my deck, in less than <span style="color:#e74c3c"><em><strong>2months</strong></em> </span>before an exam use this config(if you want to, you can try increasing new cards/day till 40, though it might overwhelm you later in life) :</p>
 
-<p>needs to be fixed</p>
+<p><img src="https://imgur.com/7ree23g.png" style="height:899px; width:1561px" /></p>
 
 <p>and switch to &quot;1.&quot; after learning all the cars</p>
 
