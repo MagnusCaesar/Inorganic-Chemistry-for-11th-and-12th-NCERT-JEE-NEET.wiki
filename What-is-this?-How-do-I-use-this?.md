@@ -10,7 +10,7 @@
 
 <p>1. If you&#39;re starting my deck in around 6 months before your target exam(feel free to increase the max interval up to 14 days[though I would recommend the range of 7-9])</p>
 
-<a href="//imgur.com/a/X6zuj1G">My anki settings</a>
+<p><img src="https://imgur.com/X6zuj1G.png" style="height:899px; width:1561px" /></p>
 
 <p><br />
 2. To start my deck, in less than <span style="color:#e74c3c"><em><strong>2months</strong></em> </span>before an exam use this config(if you want to, you can try increasing new cards/day till 40, though it might overwhelm you later in life) :</p>
