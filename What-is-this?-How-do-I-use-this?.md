@@ -15,7 +15,7 @@
 <p><br />
 2. To start my deck, in less than <span style="color:#e74c3c"><em><strong>2months</strong></em> </span>before an exam use this config(if you want to, you can try increasing new cards/day till 40, though it might overwhelm you later in life) :</p>
 
-<p><img src="https://ckeditor.com/apps/ckfinder/userfiles/files/image(1).png" style="height:888px; width:1561px" /></p>
+<p>needs to be fixed</p>
 
 <p>and switch to &quot;1.&quot; after learning all the cars</p>
 
