@@ -10,7 +10,7 @@
 
 <p>1. If you&#39;re starting my deck in around 6 months before your target exam(feel free to increase the max interval up to 14 days[though I would recommend the range of 7-9])</p>
 
-<p><img src="https://ckeditor.com/apps/ckfinder/userfiles/files/image.png" style="height:899px; width:1561px" /></p>
+<p>needs to updated></p>
 
 <p><br />
 2. To start my deck, in less than <span style="color:#e74c3c"><em><strong>2months</strong></em> </span>before an exam use this config(if you want to, you can try increasing new cards/day till 40, though it might overwhelm you later in life) :</p>
